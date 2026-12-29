@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="drejcl.eu — osebni prostor za tehnologijo, IT, omrežja in projekte.">
+  <meta name="theme-color" content="#080d16">
+  <title>drejcl.eu — IT, omrežja & projekti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="drejcl.eu domov"><span class="brand-mark">d<span>.</span></span><span>drejcl<span class="dim">.eu</span></span></a>
+    <nav aria-label="Glavna navigacija">
+      <a href="#about">O meni</a><a href="#focus">Področja</a><a href="#projects">Projekti</a><a href="#contact" class="nav-cta">Kontakt <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" aria-label="Odpri navigacijo" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> OSEBNI TEHNOLOŠKI DNEVNIK</p>
+        <h1>Raziskujem.<br><span>Gradim.</span><br>Izboljšujem<span class="accent">.</span></h1>
+        <p class="hero-lead">Dobrodošel na drejcl.eu — mojem kotičku za IT, omrežja, infrastrukturo in projekte, ki se začnejo z vprašanjem »Kaj pa, če …?«</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Razišči projekte <span>↘</span></a><a class="button ghost" href="#about">Več o meni</a></div>
+        <div class="hero-meta"><span><i></i> RADOVEDNOST JE MOTOR</span><span>EST. 2026</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <img class="profile-img" src="images/profil-karikatura.png" alt="Karikatura avtorja spletne strani drejcl.eu">
+        <div class="float-card card-top"><span class="tiny-dot"></span> SYSTEM ONLINE</div>
+        <div class="float-card card-bottom"><span class="mono">01 /</span> BUILD • LEARN • REPEAT</div>
+        <div class="corner corner-a"></div><div class="corner corner-b"></div>
+      </div>
+      <div class="scroll-cue"><span></span> POMIK NAVZDOL</div>
+    </section>
+
+    <section class="section wrap about" id="about">
+      <div class="section-index">01 <span>/</span> O MENI</div>
+      <div class="about-grid">
+        <div><p class="eyebrow">NEKAJ BESED</p><h2>Vedno nekaj<br><span>novega za odkriti.</span></h2></div>
+        <div class="about-text">
+          <p class="large">Sem radoveden raziskovalec tehnologije, ki uživa v razumevanju, kako stvari delujejo — in še raje v tem, da jih spravi v delovanje.</p>
+          <p>Zanimajo me računalniška omrežja, strežniki, varnost, avtomatizacija in pametne rešitve. Najraje se učim skozi prakso: z načrtovanjem, testiranjem, odpravljanjem napak in novimi projekti.</p>
+          <p>Na tej strani zbiram ideje, zapiske in izkušnje. Brez velikih besed — predvsem konkretne stvari, ki sem jih raziskal ali izdelal.</p>
+          <div class="signature"><span class="signature-line"></span><span>drejcl.eu</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap focus" id="focus">
+      <div class="section-index">02 <span>/</span> PODROČJA</div>
+      <div class="section-title-row"><div><p class="eyebrow">KAJ ME ZANIMA</p><h2>Tehnologija v praksi<span class="accent">.</span></h2></div><p class="section-intro">Od omrežne infrastrukture do avtomatizacije — vedno je prostor za nov izziv.</p></div>
+      <div class="focus-grid">
+        <article class="focus-card"><div class="card-number">01</div><div class="line-icon">⌘</div><h3>Omrežja & varnost</h3><p>Usmerjanje, požarni zidovi, VPN, DNS, nadzor prometa in iskanje vzrokov za težave.</p><div class="tags"><span>pfSense</span><span>VPN</span><span>DNS</span></div></article>
+        <article class="focus-card featured"><div class="card-number">02</div><div class="line-icon">▣</div><h3>Strežniki & infrastruktura</h3><p>Virtualizacija, Linux, Docker, storitve v domačem okolju in zanesljive varnostne kopije.</p><div class="tags"><span>Proxmox</span><span>Ubuntu</span><span>Docker</span></div></article>
+        <article class="focus-card"><div class="card-number">03</div><div class="line-icon">⌁</div><h3>Avtomatizacija & IoT</h3><p>Povezovanje naprav, pametni dom, spremljanje sistemov in poenostavljanje opravil.</p><div class="tags"><span>Home Assistant</span><span>IoT</span><span>API</span></div></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="wrap">
+        <div class="section-index">03 <span>/</span> PROJECTS</div>
+        <div class="section-title-row"><div><p class="eyebrow">IZ IDEJE V DELOVANJE</p><h2>Projekti & laboratorij<span class="accent">.</span></h2></div><p class="section-intro">Moj digitalni laboratorij. Sistemi, omrežja in rešitve, ki jih načrtujem, postavljam in izboljšujem.</p></div>
+
+        <div class="project-feature">
+          <div class="project-feature-visual">
+            <img src="images/lab-topology.svg" alt="Shema domačega IT laboratorija — nadomestna grafika">
+            <div class="visual-label label-top"><span class="pulse"></span> HOMELAB / TOPOLOGY</div>
+            <div class="visual-label label-bottom">NETWORK MAP <b>01.0</b></div>
+          </div>
+          <div class="project-feature-copy">
+            <p class="eyebrow">FEATURED ENVIRONMENT / 001</p>
+            <h3>Home IT<br><span>Laboratory.</span></h3>
+            <p>Okolje za virtualizacijo, omrežno varnost, nadzor in samostojno gostovanje storitev. Vse povezano v en laboratorij, kjer lahko varno preizkušam nove zamisli.</p>
+            <div class="feature-stack"><span>PROXMOX</span><span>PFSENSE</span><span>UBUNTU</span><span>SYNOLOGY</span><span>DOCKER</span></div>
+            <a class="text-link" href="#project-cards">Poglej projekte <span>↘</span></a>
+          </div>
+        </div>
+
+        <div class="project-heading" id="project-cards"><span>SELECTED PROJECTS</span><span>01 — 04 / IN PROGRESS</span></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-image"><img src="images/proxmox.svg" alt="Strežniška infrastruktura"><span class="project-id">P.001</span></div>
+            <div class="project-card-body"><div class="project-category">VIRTUALIZATION / INFRA</div><h3>Proxmox & Home Lab</h3><p>Virtualni strežniki, Linux okolja, Docker vsebniki in storitve za domači laboratorij.</p><div class="project-tech"><span>Proxmox</span><span>Ubuntu</span><span>Docker</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-image"><img src="images/network.svg" alt="Omrežna infrastruktura"><span class="project-id">P.002</span></div>
+            <div class="project-card-body"><div class="project-category">NETWORK / SECURITY</div><h3>Network & Firewall</h3><p>Načrtovanje omrežja, pfSense, VPN, DNS, segmentacija in varnejši oddaljeni dostop.</p><div class="project-tech"><span>pfSense</span><span>VPN</span><span>DNS</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-image"><img src="images/automation.svg" alt="Avtomatizacija in pametni dom"><span class="project-id">P.003</span></div>
+            <div class="project-card-body"><div class="project-category">AUTOMATION / IOT</div><h3>Smart Home Systems</h3><p>Povezovanje naprav in storitev, avtomatizacije ter spremljanje domačega okolja.</p><div class="project-tech"><span>Home Assistant</span><span>IoT</span><span>MQTT</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-image"><img src="images/monitoring.svg" alt="Spremljanje in analiza dnevniških zapisov"><span class="project-id">P.004</span></div>
+            <div class="project-card-body"><div class="project-category">MONITORING / LOGS</div><h3>Central Log Monitoring</h3><p>Zbiranje, pregled in analiza dnevniških zapisov za lažje odkrivanje napak in varnostnih dogodkov.</p><div class="project-tech"><span>Graylog</span><span>Syslog</span><span> pfBlockerNG</span></div></div>
+          </article>
+        </div>
+        <p class="projects-footnote"><span class="pulse"></span> PROJEKTI SE SPROTI DOPOLNJUJEJO — NEKATERI SO ŠE V RAZVOJU.</p>
+      </div>
+    </section>
+
+    <section class="section wrap notes">
+      <div class="section-index">04 <span>/</span> ZAPISKI</div>
+      <div class="notes-panel"><div><p class="eyebrow">VSAK PROJEKT NEKAJ NAUČI</p><h2>Beležim tudi<br><span>pot do rešitve.</span></h2></div><p>Na blogu bodo svoje mesto našli kratki vodiči, uporabni ukazi, konfiguracijski namigi in zapisi o napakah, ki sem jih uspel razvozlati. Ker je dobra rešitev še boljša, če jo lahko deliš.</p><span class="notes-symbol">[ _ ]</span></div>
+    </section>
+
+    <section class="contact" id="contact"><div class="wrap contact-inner"><p class="eyebrow"><span class="pulse"></span> POVEŽIVA SE</p><h2>Imaš vprašanje<br>ali dobro idejo<span class="accent">?</span></h2><p>Vedno sem odprt za zanimive tehnološke pogovore in izmenjavo izkušenj.</p><a class="button primary" href="mailto:info@drejcl.eu">Pošlji sporočilo <span>↗</span></a><small>Pred objavo preveri oziroma zamenjaj e-poštni naslov.</small></div></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#home"><span class="brand-mark">d<span>.</span></span><span>drejcl<span class="dim">.eu</span></span></a><span>© <span id="year"></span> drejcl.eu · VSE PRAVICE PRIDRŽANE</span><a href="#home" class="back-top">NAZAJ NA VRH ↑</a></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.topbar nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>

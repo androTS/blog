@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d35"/><stop offset="1" stop-color="#080d16"/></linearGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7b9bff" stroke-opacity=".12"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#p)"/>
+<g fill="none" stroke="#7b9bff" stroke-width="2" opacity=".8"><circle cx="400" cy="235" r="118"/><circle cx="400" cy="235" r="78" stroke-dasharray="8 12"/><path d="M170 235H630M400 65V405M270 105L530 365M530 105L270 365" opacity=".35"/><path d="M180 420H620" opacity=".5"/></g>
+<text x="400" y="250" text-anchor="middle" fill="#e8edf5" font-family="monospace" font-size="30" letter-spacing="8">NETWORK</text><text x="400" y="455" text-anchor="middle" fill="#7b9bff" opacity=".7" font-family="monospace" font-size="13" letter-spacing="5">REPLACE THIS IMAGE</text></svg>
